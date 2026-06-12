@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Whimsical Bridge</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#F8F5EF;
+    color:#3D5A40;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.35)
+    ),
+    url("3.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-card{
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(12px);
+
+    color:white;
+}
+
+.hero-card h1{
+    font-size:4rem;
+}
+
+.hero-card p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:20px;
+    font-size:2.5rem;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* GALLERY */
+
+.gallery{
+    padding:60px 10%;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+}
+
+.gallery img{
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.03);
+}
+
+/* DETAIL */
+
+.detail{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.detail h2{
+    margin-bottom:25px;
+}
+
+.detail img{
+    width:100%;
+    max-width:700px;
+
+    border-radius:24px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.2);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#3D5A40;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <div class="hero-card">
+
+        <h1>Whimsical Bridge</h1>
+
+        <p>
+            A peaceful place where nature,
+            connection and creativity meet.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>About</h2>
+
+    <p>
+        This small bridge represents connection,
+        community and the beauty of simple details.
+        Surrounded by greenery and natural light,
+        it creates a calm and welcoming atmosphere.
+    </p>
+
+</section>
+
+<section class="gallery">
+
+    <img src="1.jpg" alt="">
+    <img src="2.jpg" alt="">
+    <img src="3.jpg" alt="">
+
+</section>
+
+<section class="detail">
+
+    <h2>Connected by Small Things</h2>
+
+    <img src="4.jpg" alt="Paper chain">
+
+</section>
+
+<footer>
+
+    <p>© 2025 Whimsical Bridge</p>
+
+</footer>
+
+</body>
+</html>
